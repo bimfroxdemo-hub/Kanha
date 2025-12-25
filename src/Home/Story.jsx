@@ -31,7 +31,7 @@ const Story = () => {
                   India’s Most Trusted & Globally Recognized{" "}
                 </span>
                 <span className="text-[#D4AF37]">
-                 Dairy Product Manufacturer
+                 Dairy Product wholesale & retail shop
                 </span>
               </p>
             </div>
@@ -41,9 +41,9 @@ const Story = () => {
               <div className="absolute -left-[7px] top-1 w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-[#D4AF37]"></div>
 
               <p className="text-gray-600 text-base sm:text-lg leading-relaxed custom-title">
-              Kanha Dairy is known across India for its uncompromised quality and purity. In 2019, 
-the renowned France-based multinational dairy leader — Lactalis Group — acquired 
-Kanha Dairy, strengthening our commitment to world-class dairy production.
+             Kanha Dairy Products is known for its purity, quality, and freshness. We provide fresh milk and premium dairy products to our customers every day, with no compromise on quality.
+
+
               </p>
             </div>
 
@@ -52,11 +52,7 @@ Kanha Dairy, strengthening our commitment to world-class dairy production.
               <div className="absolute -left-[7px] top-1 w-3 h-3 sm:w-4 sm:h-4 rounded-full bg-[#D4AF37]"></div>
 
               <p className="text-gray-700 text-base sm:text-lg leading-relaxed custom-title">
-               With the global expertise of Lactalis Group and our strong local network of dedicated 
-farmers, Kanha Dairy delivers dairy products that meet international standards of 
-freshness, nutrition, and quality. This powerful combination has elevated our vision, 
-helping us provide premium, hygienic, and consistently fresh dairy products to 
-customers across India. 
+               We follow high dairy standards and work with a trusted dairy supply network to deliver products that are nutritious, hygienic, and great in taste. Whether wholesale or retail, our commitment remains the same — to supply pure, safe, and consistently fresh dairy products to every customer.
               </p>
             </div>
           </div>
