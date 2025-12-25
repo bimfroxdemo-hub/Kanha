@@ -28,7 +28,7 @@ const Story = () => {
 
               <p className="text-2xl sm:text-3xl md:text-4xl font-bold leading-snug custom-title whitespace-normal">
                 <span className="text-gray-700 leading-relaxed">
-                  India’s Most Trusted & Globally Recognized{" "}
+                  India’s Most Trusted & Gujarat Recognized{" "}
                 </span>
                 <span className="text-[#D4AF37]">
                  Dairy Product wholesale & retail shop
